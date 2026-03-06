@@ -1,11 +1,9 @@
 import pandas as pd
+import matplotlib.pyplot as plt
 
 
 def main():
-    data = pd.read_csv("wines_SPA.csv")
-    print(data.sample(10))
-
-
+   pass
 
 if __name__ == "__main__":
     main()
